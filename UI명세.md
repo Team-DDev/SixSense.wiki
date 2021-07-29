@@ -7,9 +7,9 @@
     - 전체 플러그인 확인: sixsense --plugin list-all
     - 추가된 플러그인 확인: sixsense --plugin list-added
     - 플러그인 추가: sixsense --plugin add plugin
-- user setting
-    - 사용자 전체 확인: sixsense --user list-all
-    - 사용자 추가 sixsense --user add-user \<id>
+- device setting
+    - 디바이스 전체 확인: sixsense --device list-all
+    - 디바이스 추가 sixsense --device add-device \<id>
 
 # 2. GUI 버전
 1. dashboard
